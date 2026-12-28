@@ -34,3 +34,7 @@ generally don't allow downloading other people's videos without it.
 
 [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org/) and
 [Flask](https://flask.palletsprojects.com/).
+
+## License
+
+[MIT](LICENSE). The tools listed above have their own licenses.
